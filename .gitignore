@@ -1,0 +1,5 @@
+# Datos generados automaticamente al usar el sistema
+datos/*.json
+__pycache__/
+.DS_Store
+Thumbs.db

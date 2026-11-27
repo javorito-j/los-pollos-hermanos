@@ -1,0 +1,3 @@
+En esta carpeta el sistema guarda automaticamente los datos en archivos JSON
+(productos.json, usuarios.json, pedidos.json y configuracion.json).
+Se crean solos la primera vez que se inicia el sistema.

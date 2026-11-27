@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Los Pollos Hermanos | Sistema Web de Ventas</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <a class="marca" href="#/tienda">
+      <img src="img/logo.svg" alt="" class="marca-logo">
+      <span>LOS POLLOS HERMANOS<small>LA CALIDAD ES LO PRIMERO</small></span>
+    </a>
+    <button class="menu-movil" id="btnMenu" aria-label="Abrir menú">☰</button>
+    <nav id="navegacion"></nav>
+  </header>
+
+  <div id="avisoModo" class="aviso-modo oculto"></div>
+
+  <main id="app">
+    <div class="cargando">Cargando sistema...</div>
+  </main>
+
+  <footer class="pie">
+    <span id="pieTexto">Los Pollos Hermanos · Sistema Web de Ventas v1.0</span>
+  </footer>
+
+  <div id="modal" class="modal-fondo oculto" role="dialog" aria-modal="true"></div>
+  <div id="notificaciones" class="notificaciones"></div>
+
+  <!-- Utilidades -->
+  <script src="js/util/sha256.js"></script>
+  <script src="js/util/ayudas.js"></script>
+  <script src="js/util/interfaz.js"></script>
+  <!-- Datos iniciales -->
+  <script src="js/datos/semilla.js"></script>
+  <!-- Núcleo -->
+  <script src="js/nucleo/almacen.js"></script>
+  <script src="js/nucleo/autenticacion.js"></script>
+  <script src="js/nucleo/carrito.js"></script>
+  <script src="js/nucleo/pedidos.js"></script>
+  <script src="js/nucleo/enrutador.js"></script>
+  <!-- Vistas del cliente -->
+  <script src="js/vistas/tienda.js"></script>
+  <script src="js/vistas/carrito.js"></script>
+  <script src="js/vistas/pago.js"></script>
+  <script src="js/vistas/mis-pedidos.js"></script>
+  <script src="js/vistas/seguimiento.js"></script>
+  <script src="js/vistas/cuenta.js"></script>
+  <!-- Vistas de administración -->
+  <script src="js/vistas/admin/resumen.js"></script>
+  <script src="js/vistas/admin/pedidos.js"></script>
+  <script src="js/vistas/admin/productos.js"></script>
+  <script src="js/vistas/admin/clientes.js"></script>
+  <script src="js/vistas/admin/ventas.js"></script>
+  <script src="js/vistas/admin/reportes.js"></script>
+  <script src="js/vistas/admin/usuarios.js"></script>
+  <script src="js/vistas/admin/configuracion.js"></script>
+  <!-- Inicio -->
+  <script src="js/app.js"></script>
+</body>
+</html>
